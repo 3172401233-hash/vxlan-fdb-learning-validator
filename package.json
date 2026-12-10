@@ -1,0 +1,11 @@
+{
+  "name": "vxlan-fdb-learning-validator",
+  "version": "1.0.0",
+  "description": "Validates VXLAN FDB learning invariants and SLOs under VM migration, VTEP restart and FDB aging",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "validate": "node src/validate.js"
+  },
+  "license": "MIT"
+}
